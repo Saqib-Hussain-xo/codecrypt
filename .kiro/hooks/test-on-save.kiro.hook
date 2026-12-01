@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Run Vitest on Engine Changes",
+  "description": "Automatically runs unit and property-based tests whenever files in src/engine/ are saved.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "src/engine/**/*.ts"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Run `npm test` to verify all unit and property-based tests still pass after editing the analysis engine."
+  }
+}
